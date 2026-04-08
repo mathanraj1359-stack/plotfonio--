@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kaviyazhakan Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: black;
+    color: white;
+}
+
+/* 🔥 Animated Background */
+body::before {
+    content: "";
+    position: fixed;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,0,0,0.15), transparent 60%);
+    animation: bgMove 10s linear infinite;
+}
+
+@keyframes bgMove {
+    0% { transform: translate(0,0); }
+    50% { transform: translate(-20%, -20%); }
+    100% { transform: translate(0,0); }
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: rgba(0,0,0,0.8);
+    position: sticky;
+    top: 0;
+}
+
+nav h2 {
+    color: crimson;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px red; }
+    to { text-shadow: 0 0 30px crimson; }
+}
+
+.hero p {
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+/* Section */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* Cards */
+.card {
+    background: rgba(255,255,255,0.05);
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    width: 80%;
+    max-width: 700px;
+    box-shadow: 0 0 20px red;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Skills */
+.skills span {
+    display: inline-block;
+    background: crimson;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 10px;
+}
+
+/* Projects */
+.project {
+    margin-top: 10px;
+}
+
+/* Contact */
+.contact a {
+    color: cyan;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+    border-top: 1px solid red;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🔴 Navbar -->
+<nav>
+    <h2>Kavi</h2>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- 🔥 Hero -->
+<section class="hero">
+    <h1>Kaviyazhakan B</h1>
+    <p>AI & Data Science Student | Developer</p>
+</section>
+
+<!-- About -->
+<section id="about" class="section">
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+        I am a second-year B.Tech student in Artificial Intelligence and Data Science 
+        at Anna University affiliated Asian College of Engineering and Technology, Coimbatore.
+        Passionate about AI, ML, and Web Development.
+        </p>
+    </div>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="section">
+    <div class="card skills">
+        <h2>Skills</h2>
+        <span>Python</span>
+        <span>Java</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Machine Learning</span>
+        <span>Data Science</span>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="section">
+    <div class="card">
+        <h2>Projects</h2>
+        <div class="project">✔ AI Chatbot</div>
+        <div class="project">✔ Data Analysis Dashboard</div>
+        <div class="project">✔ ML Prediction Model</div>
+        <div class="project">✔ Portfolio Website</div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section">
+    <div class="card contact">
+        <h2>Contact</h2>
+        <p>Email: kavipaingai555@gmail.com</p>
+        <p>LinkedIn: <a href="#">Add your link</a></p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Kaviyazhakan | Built with ❤️</p>
+</footer>
+
+</body>
